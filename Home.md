@@ -26,7 +26,7 @@ Voy a meter una imagen para probar...
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencia)
 
-## Currículum Vitae
+## CurrículumVitae
 
 ## Equipo utilizado
 
