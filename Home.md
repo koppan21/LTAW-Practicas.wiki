@@ -21,14 +21,14 @@ Voy a meter una imagen para probar...
 
 ************************************************
 ## Contenido
-* [Currículum Vitae](#{Currículum Vitae})
-* [Equipo utilizado](#Equipoutilizado)
+* [Currículum Vitae](#CV)
+* [Equipo](#Equipo)
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencia)
 
-## Currículum Vitae
+## CV
 
-## Equipo utilizado
+## Equipo
 
 ## Enlaces
 
