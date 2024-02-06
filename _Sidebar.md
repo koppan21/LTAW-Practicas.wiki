@@ -1,4 +1,4 @@
-Página Principal
+[Página principal](https://github.com/koppan21/LTAW-Practicas/wiki)
 
 ## Documentación
 * Práctica 0
