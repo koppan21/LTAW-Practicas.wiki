@@ -22,7 +22,7 @@ Voy a meter una imagen para probar...
 ************************************************
 ## Contenido
 * [Currículum Vitae](#CurrículumVitae)
-* [Equipo utilizado](#Equipo utilizado)
+* [Equipo utilizado](#Equipoutilizado)
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencia)
 
