@@ -18,3 +18,19 @@ Voy a meter una imagen para probar...
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+
+************************************************
+## Contenido
+* [Currículum Vitae](#CurrículumVitae)
+* [Equipo utilizado](#Equipo utilizado)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
+
+## Currículum Vitae
+
+## Equipo utilizado
+
+## Enlaces
+
+## Licencia
+
