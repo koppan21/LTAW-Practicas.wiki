@@ -1,7 +1,7 @@
 [Página principal](https://github.com/koppan21/LTAW-Practicas/wiki)
 
 ## Documentación
-* [Práctica 0](https://github.com/koppan21/LTAW-Practicas/wiki)
+* [Práctica 0](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-0:-Herramientas)
 * [Práctica 1](https://github.com/koppan21/LTAW-Practicas/wiki)
 * [Práctica 2](https://github.com/koppan21/LTAW-Practicas/wiki)
 * [Práctica 3](https://github.com/koppan21/LTAW-Practicas/wiki)
