@@ -27,6 +27,7 @@ Voy a meter una imagen para probar...
 * [Licencia](#Licencia)
 
 ## CV
+![Hola!](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/panda_hi.jpeg)
 
 ## Equipo
 
