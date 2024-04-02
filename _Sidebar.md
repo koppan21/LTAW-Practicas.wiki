@@ -2,7 +2,7 @@
 
 ## Documentación
 * [Práctica 0](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-0:-Herramientas)
-* [Práctica 1](https://github.com/koppan21/LTAW-Practicas/wiki)
+* [Práctica 1](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js.-Tienda-B%C3%A1sica)
 * [Práctica 2](https://github.com/koppan21/LTAW-Practicas/wiki)
 * [Práctica 3](https://github.com/koppan21/LTAW-Practicas/wiki)
 * [Práctica 4](https://github.com/koppan21/LTAW-Practicas/wiki)
