@@ -37,4 +37,5 @@ Te doy la bienvenida a mi repositorio de prácticas de LTAW, espero que nos divi
 ## Enlaces
 
 ## Licencia
+![Licencia](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/CC.png)
 
