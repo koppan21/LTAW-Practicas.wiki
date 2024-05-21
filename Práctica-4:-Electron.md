@@ -8,7 +8,7 @@ En esta práctica vamos a convertir el servidor de chat de la práctica 3 en una
 Se cumplen todas las especificaciones básicas:
 * **Información de versiones** de Node, Electron y Chrome.
 * **URL** de la aplicación de chat.
-* **Mensajes **que llegan al servidor.
+* **Mensajes** que llegan al servidor.
 * **Botón de pruebas** para enviar un mensaje a todos los clientes conectados.
 
 ## Mejoras
