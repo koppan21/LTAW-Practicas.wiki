@@ -35,6 +35,25 @@ Este manual proporciona instrucciones básicas para entender, instalar y ejecuta
 3. **Ejecución del servidor**. Abre una ventana de comandos en el directorio donde se encuentra el archivo "tienda.js" e inicia el servidor ejecutando el comando `node tienda.js` Deberías ver el mensaje _"Servidor de Tequila Temptations activado!. Escuchando en puerto: 9090"_.
 4. **Accede a la aplicación**. Abre tu navegador web y navega a http://localhost:9090. Si todo está configurado correctamente, deberías ver el contenido de index.html.
 
+### USO DE LA APLICACIÓN
+1. Al ingresar a la aplicación se ve la página principal:
+
+![Página principal de Tequila Temptations](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_1.png)
+
+2. En ella tenemos tres productos con un enlace a su respectiva página:
+
+![Productos](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_2.png)
+![Producto 1](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_3.png)
+
+3. En caso de solicitarse algún recurso no disponible se lanza la siguiente página de error y se avisa al servidor:
+
+![Error 404](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/error.png)
+![Error 404](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/error_server.png)
+
+Aquí tenemos un pequeño gif con su funcionamiento:
+
+![Funcionamiento de la aplicación](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt.gif)
+
 ***
 
 ## Documentación técnica
@@ -115,22 +134,3 @@ console.log("Servidor de Tequila Temptations activado!. Escuchando en puerto: " 
 ```
 
 ***
-
-## Funcionamiento
-Al ingresar a la aplicación se ve la página principal:
-
-![Página principal de Tequila Temptations](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_1.png)
-
-En ella tenemos tres productos con un enlace a su respectiva página:
-
-![Productos](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_2.png)
-![Producto 1](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_3.png)
-
-En caso de solicitarse algún recurso no disponible se lanza la siguiente página de error y se avisa al servidor:
-
-![Error 404](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/error.png)
-![Error 404](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/error_server.png)
-
-Aquí tenemos un pequeño gif con su funcionamiento:
-
-![Funcionamiento de la aplicación](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt.gif)
