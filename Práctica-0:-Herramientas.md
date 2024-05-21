@@ -14,18 +14,18 @@ Hola! Soy una estudiante de ISAM de la URJC, llena de ojeras y con mucho sueño,
 Te doy la bienvenida a mi repositorio de prácticas de LTAW, espero que nos divirtamos!
 
 ### DATOS PERSONALES
-**Nombre:** Sam
-**Edad:** 22 años
-**Género:** Panda
+* **Nombre:** Sam
+* **Edad:** 22 años
+* **Género:** Panda
 
 ### EDUCACIÓN
-**Bachillerato de Ciencias.** IES Carlos III (2020)
-**Ingeniería en Sistemas Audiovisuales y Multimedia.** Universidad Rey Juan Carlos. (Cursando)
+* **Bachillerato de Ciencias.** IES Carlos III (2020)
+* **Ingeniería en Sistemas Audiovisuales y Multimedia.** Universidad Rey Juan Carlos. (Cursando)
 
 ### EXPERIENCIA
-* **Voluntariado.** Cruz Roja.
-* **Catadora** de alcohol.
-* **Dormir**. (Nivel Experto)
+* **Voluntariado.** Cruz Roja
+* **Catadora** de alcohol
+* **Dormir** (Nivel Experto)
 
 ### INFORMÁTICA
 | Lenguajes de programación | Nivel |
@@ -42,13 +42,18 @@ Te doy la bienvenida a mi repositorio de prácticas de LTAW, espero que nos divi
 | Español| Nativo |
 | Inglés| Intermedio |
 
+### Cita favorita
+`_"El único límite para nuestra realización del mañana serán nuestras dudas de hoy."_ - Franklin D. Roosevelt`
+
+***
+
 ## Equipo
 ### HARDWARE
 * **OMEN** by HP Laptop 17-an0xx
- * **Procesador:** Intel(R) Core(TM) i7-7700HQ @ 2.80GHz, 2808MHz, 4 procesadores
- * **Tarjeta Gráfica:** NVIDIA GeForce GTX 1050
- * **RAM:** 8GB
- * **Almacenamiento:** 1TB
+  * **Procesador:** Intel(R) Core(TM) i7-7700HQ @ 2.80GHz, 2808MHz, 4 procesadores
+  * **Tarjeta Gráfica:** NVIDIA GeForce GTX 1050
+  * **RAM:** 8GB
+  * **Almacenamiento:** 1TB
 ### SOFTWARE
 * **OS:** Windows 10 Home. Versión 22H2
 * **Tipo de Sistema:** Sistema operativo de 64 bits, procesador basado en x64
