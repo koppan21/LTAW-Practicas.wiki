@@ -27,9 +27,38 @@ Este manual proporciona instrucciones básicas para entender, instalar y ejecuta
 ### REQUISITOS DEL SISTEMA
 * Node.js instalado en tu máquina. Puedes descargarlo e instalarlo desde [nodejs.org](https://nodejs.org/).
 ### INSTALACIÓN Y CONFIGURACIÓN INICIAL
-1. **Instalar Node.js**. Asegúrate de tener Node.js instalado en tu máquina. Puedes verificarlo ejecutando node -v y npm -v en la línea de comandos.
+1. **Instalar Node.js**. Asegúrate de tener Node.js instalado en tu máquina. Puedes verificarlo ejecutando `node -v` y `npm -v` en la línea de comandos.
 2. **Descargar** la carpeta que contiene la práctica, carpeta **P1**. En ella se encuentran tanto el servidor como los archivos estáticos e imágenes necesarias.
-3. **Ejecución del servidor**. Abre una ventana de comandos en el directorio donde se encuentra el archivo "tienda.js" e inicia el servidor ejecutando el siguiente comando:
-`node tienda.js`
-Deberías ver el mensaje _"Servidor de Tequila Temptations activado!. Escuchando en puerto: 9090"_.
+3. **Ejecución del servidor**. Abre una ventana de comandos en el directorio donde se encuentra el archivo "tienda.js" e inicia el servidor ejecutando el comando `node tienda.js` Deberías ver el mensaje _"Servidor de Tequila Temptations activado!. Escuchando en puerto: 9090"_.
 4. **Accede a la aplicación**. Abre tu navegador web y navega a http://localhost:9090. Si todo está configurado correctamente, deberías ver el contenido de index.html.
+
+## Documentación técnica
+### IMPORTACIÓN DE MÓDULOS
+El código comienza importando los módulos necesarios:
+* http: Para crear el servidor HTTP.
+* fs: Para interactuar con el sistema de archivos.
+* path: Para manejar y transformar rutas de archivos.
+### CONFIGURACIÓN DEL PUERTO
+    const PUERTO = 9090;
+El servidor escuchará en el puerto 9090.
+### CREACIÓN DEL SERVIDOR Y MANEJO DE SOLICITUDES
+El servidor se crea utilizando `http.createServer`, y maneja las solicitudes de la siguiente manera:
+1. Determinación del Archivo Solicitado
+    const url = req.url === '/' ? '/index.html' : req.url;
+    const filePath = path.join(__dirname, url);
+    const extname = String(path.extname(filePath)).toLowerCase();
+* Si la solicitud es para la raíz ('/'), se sirve 'index.html'.
+* Se construye la ruta completa del archivo solicitado.
+2. Definición de Tipos MIME
+    const mimeTypes = {
+      '.html': 'text/html',
+      '.js'  : 'text/javascript',
+      '.css' : 'text/css',
+      '.json': 'application/json',
+      '.png' : 'image/png',
+      '.jpg' : 'image/jpg',
+      'jpeg' : 'image/jpeg',
+      '.gif' : 'image/gif',
+      '.ico' : 'image/ico',
+    };
+
