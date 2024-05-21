@@ -37,9 +37,19 @@ npm install
 No se han implementado nuevas interacciones desde la versión anterior. Aquí un pequeño resumen del funcionamiento:
 1. **Ingreso al Chat:** Cuando la aplicación se inicia, se le solicitará que ingrese un apodo en la página web que se abre automáticamente. Ingrese su apodo y presione Enter o haga clic en el botón "Unirse al chat"
 2. **Enviar Mensajes:** Una vez que haya ingresado al chat, puede enviar mensajes en el campo de entrada en la parte inferior de la ventana del chat. Escriba su mensaje y presione Enter o el botón para enviarlo.
-3. Comandos de Chat: Puede utilizar ciertos comandos precedidos por "/" para realizar acciones específicas, como ver la lista de usuarios conectados, obtener ayuda, etc. (por ejemplo, /help, /list, /hello, /date).
-4. Mensajes del servidor: Los mensajes en gris provienen del servidor.
-5. Desconexión: Para salir del chat, simplemente cierre la ventana de la aplicación.
+3. **Comandos de Chat:** Puede utilizar ciertos comandos precedidos por "/" para realizar acciones específicas, como ver la lista de usuarios conectados, obtener ayuda, etc. (por ejemplo, /help, /list, /hello, /date).
+4. **Mensajes del servidor:** Los mensajes en gris provienen del servidor.
+5. **Desconexión:** Para salir del chat, simplemente cierre la ventana de la aplicación.
+
+### SERVIDOR
+* Muestra la información de versiones y el número de clientes.
+
+![Servidor en Electron](https://github.com/koppan21/LTAW-Practicas/blob/main/P4/wiki/h2.png)
+
+* Muestra las solicitudes de comandos especiales, mensajes de conexión, desconexión y de clientes.
+
+![Servidor en Electron](https://github.com/koppan21/LTAW-Practicas/blob/main/P4/wiki/h3.png)
+![Servidor en Electron](https://github.com/koppan21/LTAW-Practicas/blob/main/P4/wiki/h4.png)
 
 ***
 
