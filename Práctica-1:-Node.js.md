@@ -44,21 +44,60 @@ El servidor escuchará en el puerto 9090.
 ### CREACIÓN DEL SERVIDOR Y MANEJO DE SOLICITUDES
 El servidor se crea utilizando `http.createServer`, y maneja las solicitudes de la siguiente manera:
 1. Determinación del Archivo Solicitado
-    const url = req.url === '/' ? '/index.html' : req.url;
-    const filePath = path.join(__dirname, url);
-    const extname = String(path.extname(filePath)).toLowerCase();
+
+```ruby
+const url = req.url === '/' ? '/index.html' : req.url;
+const filePath = path.join(__dirname, url);
+const extname = String(path.extname(filePath)).toLowerCase();
+```
+
 * Si la solicitud es para la raíz ('/'), se sirve 'index.html'.
 * Se construye la ruta completa del archivo solicitado.
 2. Definición de Tipos MIME
-    const mimeTypes = {
-      '.html': 'text/html',
-      '.js'  : 'text/javascript',
-      '.css' : 'text/css',
-      '.json': 'application/json',
-      '.png' : 'image/png',
-      '.jpg' : 'image/jpg',
-      'jpeg' : 'image/jpeg',
-      '.gif' : 'image/gif',
-      '.ico' : 'image/ico',
-    };
 
+```ruby
+const mimeTypes = {
+  '.html': 'text/html',
+  '.js'  : 'text/javascript',
+  '.css' : 'text/css',
+  '.json': 'application/json',
+  '.png' : 'image/png',
+  '.jpg' : 'image/jpg',
+  'jpeg' : 'image/jpeg',
+  '.gif' : 'image/gif',
+  '.ico' : 'image/ico',
+};
+```
+
+3. Lectura y Respuesta con el Archivo Solicitado
+
+´´´ruby
+fs.readFile(filePath, (error, data) => {
+  if (error) {
+    if (error.code === 'ENOENT') {
+      fs.readFile('error404.html', (error, data) => {
+        const contentType = mimeTypes['.html'];
+        res.writeHead(404, { 'Content-Type': contentType });
+        res.end(data);
+        console.log("ERROR 404");
+      });
+    } else {
+      res.writeHead(500);
+      res.end(`Error: ${error.code}`);
+      console.log("ERROR 500");
+      console.log(error.message);
+    }
+    return;
+  }
+  
+  const contentType = mimeTypes[extname] || 'application/octet-stream';
+  res.writeHead(200, { 'Content-Type': contentType });
+  res.end(data, 'utf-8');
+});
+´´´
+### INICIO DEL SERVIDOR
+Finalmente, el servidor se pone a escuchar en el puerto especificado:
+```ruby
+server.listen(PUERTO);
+console.log("Servidor de Tequila Temptations activado!. Escuchando en puerto: " + PUERTO);
+```
