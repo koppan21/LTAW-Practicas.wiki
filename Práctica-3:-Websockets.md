@@ -41,10 +41,21 @@ npm install express socket.io colors body-parser
 
 ### USO DE LA APLICACIÓN
 1. La página principal permite al usuario ingresar un apodo. Tras enviar el apodo, el usuario es redirigido a 'chat.html' con el apodo como parámetro de la URL.
+
 ![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/c1.png)
+
 2. En la siguiente página el usuario se encuentra en un chat en tiempo real con un mensaje de bienvenida y puede enviar mensajes que serán visibles para todos los usuarios conectados. Se notifica al servidor y a los demás usuarios de la nueva conexión.
+
+![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/c3.png)
+
 3. Hay una serie de comandos especiales que el usuario puede solicitar sin que los demás usuarios lo sepan.
+
+![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/comandos.png)
+
 4. Cuando un usuario se desconecta, se envía un mensaje al chat y al servidor indicando la desconexión de dicho usuario.
+
+![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/disconect.png)
+
 
 ***
 
