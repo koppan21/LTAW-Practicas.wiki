@@ -1,7 +1,3 @@
-# Herramientas
-
-***
-
 ## Contenido
 * [Currículum Vitae](#CV)
 * [Equipo](#Equipo)
