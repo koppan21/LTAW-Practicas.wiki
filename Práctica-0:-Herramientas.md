@@ -6,6 +6,8 @@
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencia)
 
+***
+
 ## CV
 ![Hola!](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/wiki/panda_hi.jpeg)
 
@@ -42,8 +44,8 @@ Te doy la bienvenida a mi repositorio de prácticas de LTAW, espero que nos divi
 | Español| Nativo |
 | Inglés| Intermedio |
 
-### Cita favorita
-`_"El único límite para nuestra realización del mañana serán nuestras dudas de hoy."_ - Franklin D. Roosevelt`
+### CITA FAVORITA
+_"El único límite para nuestra realización del mañana serán nuestras dudas de hoy."_ - Franklin D. Roosevelt
 
 ***
 
@@ -58,8 +60,12 @@ Te doy la bienvenida a mi repositorio de prácticas de LTAW, espero que nos divi
 * **OS:** Windows 10 Home. Versión 22H2
 * **Tipo de Sistema:** Sistema operativo de 64 bits, procesador basado en x64
 
+***
+
 ## Enlaces
 **Instagram:** [sam_withm](https://www.instagram.com/sam_withm/)
+
+***
 
 ## Licencia
 ![Licencia](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/wiki/CC.png)
