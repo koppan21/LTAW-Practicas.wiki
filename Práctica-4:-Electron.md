@@ -12,7 +12,7 @@ Se cumplen todas las especificaciones básicas:
 * **Botón de pruebas** para enviar un mensaje a todos los clientes conectados.
 
 ## Mejoras
-
+* QR con la URL.
 
 ***
 
