@@ -172,7 +172,3 @@ io.on('connect', (socket) => {
 
 * **chat-server.js:** Archivo principal del servidor.
 * **/public:** Directorio que contiene archivos estáticos como HTML, CSS y JavaScript.
-
-***
-
-## Funcionamiento
