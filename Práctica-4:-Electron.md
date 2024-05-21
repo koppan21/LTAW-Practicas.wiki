@@ -2,7 +2,7 @@
 ## Introducción
 En esta práctica vamos a convertir el servidor de chat de la práctica 3 en una aplicación nativa.
 
-![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/c2.png)
+![Servidor en Electron](https://github.com/koppan21/LTAW-Practicas/blob/main/P4/wiki/h1.png)
 
 ## Especificaciones
 Se cumplen todas las especificaciones básicas:
