@@ -23,6 +23,8 @@ Se cumplen todas las especificaciones básicas, tanto en el servidor como en fro
 * Efectos cuando se posiciona el ratón sobre las imágenes de la página principal.
 * El enlace a la página principal es la imagen del logo de la tienda.
 
+***
+
 ## Manual de usuario
 Este manual proporciona instrucciones básicas para entender, instalar y ejecutar el código proporcionado. El servidor se encarga de servir archivos estáticos desde un directorio, manejando solicitudes HTTP y respondiendo con el contenido apropiado o errores en caso de problemas.
 ### REQUISITOS DEL SISTEMA
@@ -32,6 +34,8 @@ Este manual proporciona instrucciones básicas para entender, instalar y ejecuta
 2. **Descargar** la carpeta que contiene la práctica, carpeta **P1**. En ella se encuentran tanto el servidor como los archivos estáticos e imágenes necesarias.
 3. **Ejecución del servidor**. Abre una ventana de comandos en el directorio donde se encuentra el archivo "tienda.js" e inicia el servidor ejecutando el comando `node tienda.js` Deberías ver el mensaje _"Servidor de Tequila Temptations activado!. Escuchando en puerto: 9090"_.
 4. **Accede a la aplicación**. Abre tu navegador web y navega a http://localhost:9090. Si todo está configurado correctamente, deberías ver el contenido de index.html.
+
+***
 
 ## Documentación técnica
 ### IMPORTACIÓN DE MÓDULOS
@@ -109,6 +113,8 @@ Finalmente, el servidor se pone a escuchar en el puerto especificado:
 server.listen(PUERTO);
 console.log("Servidor de Tequila Temptations activado!. Escuchando en puerto: " + PUERTO);
 ```
+
+***
 
 ## Funcionamiento
 Al ingresar a la aplicación se ve la página principal:
