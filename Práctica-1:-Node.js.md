@@ -16,11 +16,12 @@ Se cumplen todas las especificaciones básicas, tanto en el servidor como en fro
 * Páginas **estáticas**.
 * **Página principal** con 3 productos con su imagen y enlace.
 * Páginas para **cada producto**.
-* Enlace a página principal.
+* **Enlace** a página principal.
 
 ## Mejoras
 * Se ha mejorado visualmente la tienda.
 * Efectos cuando se posiciona el ratón sobre las imágenes de la página principal.
+* El enlace a la página principal es la imagen del logo de la tienda.
 
 ## Manual de usuario
 Este manual proporciona instrucciones básicas para entender, instalar y ejecutar el código proporcionado. El servidor se encarga de servir archivos estáticos desde un directorio, manejando solicitudes HTTP y respondiendo con el contenido apropiado o errores en caso de problemas.
@@ -35,6 +36,12 @@ Este manual proporciona instrucciones básicas para entender, instalar y ejecuta
 ## Documentación técnica
 ### IMPORTACIÓN DE MÓDULOS
 El código comienza importando los módulos necesarios:
+```ruby
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+```
+
 * http: Para crear el servidor HTTP.
 * fs: Para interactuar con el sistema de archivos.
 * path: Para manejar y transformar rutas de archivos.
@@ -43,7 +50,7 @@ El código comienza importando los módulos necesarios:
 El servidor escuchará en el puerto 9090.
 ### CREACIÓN DEL SERVIDOR Y MANEJO DE SOLICITUDES
 El servidor se crea utilizando `http.createServer`, y maneja las solicitudes de la siguiente manera:
-1. Determinación del Archivo Solicitado
+#### 1. Determinación del Archivo Solicitado
 
 ```ruby
 const url = req.url === '/' ? '/index.html' : req.url;
@@ -53,7 +60,7 @@ const extname = String(path.extname(filePath)).toLowerCase();
 
 * Si la solicitud es para la raíz ('/'), se sirve 'index.html'.
 * Se construye la ruta completa del archivo solicitado.
-2. Definición de Tipos MIME
+#### 2. Definición de Tipos MIME
 
 ```ruby
 const mimeTypes = {
@@ -69,9 +76,9 @@ const mimeTypes = {
 };
 ```
 
-3. Lectura y Respuesta con el Archivo Solicitado
+#### 3. Lectura y Respuesta con el Archivo Solicitado
 
-´´´ruby
+```ruby
 fs.readFile(filePath, (error, data) => {
   if (error) {
     if (error.code === 'ENOENT') {
@@ -94,10 +101,26 @@ fs.readFile(filePath, (error, data) => {
   res.writeHead(200, { 'Content-Type': contentType });
   res.end(data, 'utf-8');
 });
-´´´
+```
+
 ### INICIO DEL SERVIDOR
 Finalmente, el servidor se pone a escuchar en el puerto especificado:
 ```ruby
 server.listen(PUERTO);
 console.log("Servidor de Tequila Temptations activado!. Escuchando en puerto: " + PUERTO);
 ```
+
+## Funcionamiento
+Al ingresar a la aplicación se ve la página principal:
+![Página principal de Tequila Temptations](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_1.png)
+
+En ella tenemos tres productos con un enlace a su respectiva página:
+![Productos](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_2.png)
+![Producto 1](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_3.png)
+
+En caso de solicitarse algún recurso no disponible se lanza la siguiente página de error y se avisa al servidor:
+![Error 404](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/error.png)
+![Error 404](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/error_server.png)
+
+Aquí tenemos un pequeño gif con su funcionamiento:
+![Funcionamiento de la aplicación](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt.gif)
