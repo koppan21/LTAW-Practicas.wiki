@@ -1,7 +1,10 @@
 # Herramientas
 
 ## Contenido
-* [[CV]]
+* [Currículum Vitae](#CV)
+* [Equipo](#Equipo)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
 
 ## CV
 ![Hola!](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/wiki/panda_hi.jpeg)
