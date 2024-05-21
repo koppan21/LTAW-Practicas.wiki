@@ -19,9 +19,13 @@ Voy a meter una imagen para probar...
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
-************************************************
-## Contenido
-* [Currículum Vitae](#CV)
-* [Equipo](#Equipo)
-* [Enlaces](#Enlaces)
-* [Licencia](#Licencia)
+La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
+* Listas de items
+* Encabezados al menos a 2 niveles
+* Imágenes
+* Enlaces
+* Texto en negrita y en cursiva
+* Al menos una tabla
+Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica. Así, las imágenes a utilizar en la página principal de la wiki (que estamos creando en la práctica 0), estarán alojadas en la carpeta P0/wiki. Las de la práctica 1 estarán en P1/wiki, las de la 2 en P2/wiki, etc...
+
+TODAS las imágenes usadas deben estar alojadas en tu repositorio
