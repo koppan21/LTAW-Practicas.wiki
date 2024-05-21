@@ -1,31 +1,71 @@
-# Bienvenido a mi wiki de LTAW
+# Herramientas
 
-Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
+## Contenido
+* [Currículum Vitae](#CV)
+* [Equipo](#Equipo)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
 
+***
 
-Voy a meter una imagen para probar...
+## CV
+![Hola!](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/wiki/panda_hi.jpeg)
 
-**NOTA**: Como especificaciones me han dicho que **todas** las imágenes que ponga en la wiki, las tengo que meter primero en mi repositorio de prácticas.
+Hola! Soy una estudiante de ISAM de la URJC, llena de ojeras y con mucho sueño, pero no faltan las risas.. vamos, que soy un panda en toda regla. Me gusta el helado y la tecnología, sobretodo móvil (de teléfonos móviles, no de redes, odio redes xd). Otaku, medio friki, informática y hacer el vago son algunas de las cosas que más me definen como ser humano en el trabajo, por lo demás soy un panda.
 
-![Logo URJC](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/Logo-urjc.png)
+Te doy la bienvenida a mi repositorio de prácticas de LTAW, espero que nos divirtamos!
 
-### Por hacer
+### DATOS PERSONALES
+* **Nombre:** Sam
+* **Edad:** 22 años
+* **Género:** Panda
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+### EDUCACIÓN
+* **Bachillerato de Ciencias.** IES Carlos III (2020)
+* **Ingeniería en Sistemas Audiovisuales y Multimedia.** Universidad Rey Juan Carlos. (Cursando)
 
-La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
-* Listas de items
-* Encabezados al menos a 2 niveles
-* Imágenes
-* Enlaces
-* Texto en negrita y en cursiva
-* Al menos una tabla
-Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica. Así, las imágenes a utilizar en la página principal de la wiki (que estamos creando en la práctica 0), estarán alojadas en la carpeta P0/wiki. Las de la práctica 1 estarán en P1/wiki, las de la 2 en P2/wiki, etc...
+### EXPERIENCIA
+* **Voluntariado.** Cruz Roja
+* **Catadora** de alcohol
+* **Dormir** (Nivel Experto)
 
-TODAS las imágenes usadas deben estar alojadas en tu repositorio
+### INFORMÁTICA
+| Lenguajes de programación | Nivel |
+|--------------|--------------|
+| Pascal | Intermedio |
+| Python | Avanzado  |
+| JavaScript | Avanzado |
+| CSS| Avanzado |
+| Swift| Intermedio |
+
+### IDIOMAS
+| Idioma | Nivel |
+|--------------|--------------|
+| Español| Nativo |
+| Inglés| Intermedio |
+
+### CITA FAVORITA
+_"El único límite para nuestra realización del mañana serán nuestras dudas de hoy."_ - Franklin D. Roosevelt
+
+***
+
+## Equipo
+### HARDWARE
+* **OMEN** by HP Laptop 17-an0xx
+  * **Procesador:** Intel(R) Core(TM) i7-7700HQ @ 2.80GHz, 2808MHz, 4 procesadores
+  * **Tarjeta Gráfica:** NVIDIA GeForce GTX 1050
+  * **RAM:** 8GB
+  * **Almacenamiento:** 1TB
+### SOFTWARE
+* **OS:** Windows 10 Home. Versión 22H2
+* **Tipo de Sistema:** Sistema operativo de 64 bits, procesador basado en x64
+
+***
+
+## Enlaces
+**Instagram:** [sam_withm](https://www.instagram.com/sam_withm/)
+
+***
+
+## Licencia
+![Licencia](https://github.com/koppan21/LTAW-Practicas/blob/main/P0/wiki/CC.png)
