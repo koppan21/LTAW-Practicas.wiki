@@ -26,7 +26,7 @@ Se cumplen todas las especificaciones básicas, tanto en el servidor como en fro
 ## Manual de usuario
 ### REQUISITOS DEL SISTEMA
 * Node.js instalado en tu máquina. Puedes descargarlo desde [nodejs.org](https://nodejs.org/).
-*npm (Node Package Manager), que se incluye con Node.js.
+* npm (Node Package Manager), que se incluye con Node.js.
 
 ### INSTALACIÓN
 1. **Instalar Node.js.** Asegúrate de tener Node.js instalado en tu máquina. Puedes verificarlo ejecutando `node -v` y `npm -v` en la línea de comandos.
