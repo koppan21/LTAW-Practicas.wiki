@@ -2,7 +2,7 @@
 ## Introducción
 En esta práctica vamos a programar una aplicación Web de Chat, utilizando **Websockets** a través de la biblioteca **Socket.io**. La aplicación permite la comunicación en tiempo real de varios usuarios en un chat general.
 
-![Página principal de Tequila Temptations](https://github.com/koppan21/LTAW-Practicas/blob/main/P1/wiki/tt_1.png)
+![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/c2.png)
 
 ## Especificaciones
 Se cumplen todas las especificaciones básicas, tanto en el servidor como en front.
@@ -41,6 +41,7 @@ npm install express socket.io colors body-parser
 
 ### USO DE LA APLICACIÓN
 1. La página principal permite al usuario ingresar un apodo. Tras enviar el apodo, el usuario es redirigido a 'chat.html' con el apodo como parámetro de la URL.
+![Página principal del chat](https://github.com/koppan21/LTAW-Practicas/blob/main/P3/wiki/c1.png)
 2. En la siguiente página el usuario se encuentra en un chat en tiempo real con un mensaje de bienvenida y puede enviar mensajes que serán visibles para todos los usuarios conectados. Se notifica al servidor y a los demás usuarios de la nueva conexión.
 3. Hay una serie de comandos especiales que el usuario puede solicitar sin que los demás usuarios lo sepan.
 4. Cuando un usuario se desconecta, se envía un mensaje al chat y al servidor indicando la desconexión de dicho usuario.
