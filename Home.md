@@ -61,7 +61,13 @@ _"El único límite para nuestra realización del mañana serán nuestras dudas 
 ***
 
 ## Enlaces
-**Instagram:** [sam_withm](https://www.instagram.com/sam_withm/)
+### REDES SOCIALES
+* [Instagram](https://www.instagram.com/sam_withm/)
+### PRÁCTICAS
+* [Práctica 1](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js)
+* [Práctica 2](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente%E2%80%90servidor.-Tienda-mejorada)
+* [Práctica 3](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets)
+* [Práctica 4](https://github.com/koppan21/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Electron)
 
 ***
 
