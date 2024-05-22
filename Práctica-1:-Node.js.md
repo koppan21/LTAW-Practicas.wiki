@@ -1,10 +1,10 @@
 # Tienda básica
-# Tienda básica
 ## Contenido
 * [Introducción](#Introducción)
 * [Especificaciones](#Especificaciones)
 * [Mejoras](#Mejoras)
 * [Manual de usuario](#Manual-de-usuario)
+* [Documentación técnica](#Documentación-técnica)
 
 ## Introducción
 Esta práctica consiste en la creación de una tienda online, tanto de la parte de servidor como de front. La temática escogida es una tienda de bebidas alcohólicas denominada _"Tequila Temptation"_, con tres productos destacados junto a su propia página de contenido.
