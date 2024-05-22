@@ -1,4 +1,11 @@
 # Chat
+## Contenido
+* [Introducción](#Introducción)
+* [Especificaciones](#Especificaciones)
+* [Mejoras](#Mejoras)
+* [Manual de usuario](#Manual-de-usuario)
+* [Documentación técnica](#Documentación-técnica)
+
 ## Introducción
 En esta práctica vamos a programar una aplicación Web de Chat, utilizando **Websockets** a través de la biblioteca **Socket.io**. La aplicación permite la comunicación en tiempo real de varios usuarios en un chat general.
 
